@@ -153,6 +153,7 @@
 #include "environment/gravity/data/include/mars_MRO110B2.hh"
 #include "environment/gravity/data/include/mars_spherical.hh"
 #include "environment/gravity/data/include/moon_GRAIL150.hh"
+#include "environment/gravity/data/include/moon_GRAIL150_DE440.hh"
 #include "environment/gravity/data/include/moon_LP150Q.hh"
 #include "environment/gravity/data/include/moon_spherical.hh"
 #include "environment/gravity/data/include/spherical_harmonics_gravity_source_default_data.hh"

@@ -1,17 +1,16 @@
 /*******************************************************************************
 
 Purpose:
-  (Lunar Prospector GRAIL150 Lunar Gravity Field,
+  (GRAIL GRGM660PRIM Lunar Gravity Field,
    Retrieved and truncated from the 660x660 (gggrx_0660pm_sha.tab) fully normalized
-   gravity coefficients data from NASA Planetary Data System (PDS) web page released
-   on 8/14/2013.
+   gravity coefficients data from NASA Planetary Data System (PDS).
 
-   https://pds-geosciences.wustl.edu/grail/grail-l-lgrs-5-rdr-v1/grail_1001/shadr/)
+   https://pds-geosciences.wustl.edu/grail/grail-l-lgrs-5-rdr-v1/grail_1001/shadr/gggrx_0660pm_sha.lbl)
 
 References:
-  (((Konopliv, A.S., et al.)(Recent Gravity Models as a Result of the Lunar
-     Prospector Mission)(Icarus, International Journal of Solar System
-     Studies, vol. 150)(2001))
+  (((Lemoine, F.G., et al.)(High-degree gravity models from GRAIL primary
+     mission data)(Journal of Geophysical Research: Planets)(2013)
+     (doi:10.1002/jgre.20118))
 
    ((Gottlieb, Robert G.) (Fast Gravity, Gravity Partials, Normalized
      Gravity, Gravity Gradient Torque and Magnetic Field: Derivation,
@@ -23,7 +22,9 @@ Assumptions and Limitations:
        other standard references.)
    (2. Gravity coefficients are static; no temporal variation.)
    (3. The C(2,0) coefficient is in a "tide-free" system (i.e. the permanent
-       tide is not included)))
+       tide is not included))
+   (4. These coefficients use the DE421 lunar principal axes frame.
+       For the DE440 frame use moon_GRAIL150_DE440 instead.))
 
 *******************************************************************************/
 

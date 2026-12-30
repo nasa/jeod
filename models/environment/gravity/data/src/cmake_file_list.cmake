@@ -5,6 +5,8 @@ earth_spherical.cc
 earth_GGM05C.cc
 earth_GGM02C.cc
 moon_GRAIL150.cc
+moon_GRAIL150_DE440.cc
+moon_GRAIL150_DE440.inc
 earth_solid_tides.cc
 mars_MRO110B2.cc
 sun_spherical.cc
